@@ -1,48 +1,36 @@
 # License
 
-Copyright © 2019-present, Ever Co. LTD. All rights reserved.
+Copyright © 2019-present, Ever Co. LTD.
 
-This software is available under an Open Source Licenses ("Community Edition"). It is suitable if your business can comply with the requirements of corresponding open-source licenses, see more information below (e.g. requirements to release your modifications under the same open-source licenses for the benefits of our community).
+Ever® Gauzy™ Platform is open source. It is released under the [Apache License, Version 2.0](LICENSE).
 
-Alternatively, commercial versions of the software must be used in accordance with the terms and conditions of separate written license agreement between you and Ever Co. LTD. With commercial license, your source code (including your changes) is kept proprietary. You can purchase a commercial licenses at <https://gauzy.co/pricing>.
+-   You may use, copy, change and distribute the software for any purpose, in open-source and in closed-source products.
+-   You do not have to publish your changes.
+-   When you distribute the software or a work based on it, keep the copyright and license notices and the [NOTICE](NOTICE) file, and state which files you changed.
+-   The license gives you a patent grant from the contributors. It gives you no rights to our trademarks (see below).
 
-In addition, Ever Co. LTD holds copyright and/or sufficient licenses to all components of the Gauzy Platform, and therefore can grant, at its sole discretion, the ability for companies, individuals, or organizations to create proprietary modules which may be dynamically linked at runtime with the portions of Gauzy Platform which fall under our copyright/license umbrella.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the [LICENSE](LICENSE) file for the full terms.
 
-We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help and will provide (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)) Ever Gauzy Enterprise edition license and free hosting option! Feel free to contact us at <mailto:ever@ever.co> to make a request. More details explained in our [Wiki](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects).
+Some files and folders state their own license (for example fonts, icons and code that comes from other projects). Where a file or a folder states a license, that license applies to it.
 
-**The default Gauzy™ Platform license, without a valid Gauzy™ Platform Small Business or Gauzy™ Platform Enterprise License agreement, is the Gauzy™ Platform Community Edition License.**
+Versions of this software released before 1 January 2027 were published under the GNU Affero General Public License, version 3 (AGPL-3.0). They stay available under that license.
 
-### _Gauzy Platform Community Edition_ License
+### Paid plans
 
-Gauzy™ Platform Community Edition available at https://github.com/ever-co/gauzy released under [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.txt).
+The software is free. When you host an App (such as Ever Gauzy or Ever Teams) yourself, its members and companies are unlimited, with or without a plan. You pay only for your own servers.
 
-If you decide to choose the Gauzy™ Platform Community Edition License, you must comply with the following terms:
+Ever Co. LTD sells services for the software:
 
-This program is free software: you can redistribute it and/or modify it under the terms of the corresponding licenses described in the LICENSE.md files located in software sub-folders and under the terms of licenses described in individual files.
+-   **Self-Hosted, Business and Unlimited plans:** membership of Ever Platform, which connects your Apps with each other and with other companies, access to Ever SI, and customer support. These plans count only the members of Ever Platform, people and AI agents.
+-   **Self-Hosted, pay once:** lifetime membership of Ever Platform and access to Ever SI for 25 members. Customer support is paid separately.
+-   **Cloud**, for the Apps that offer it: we run the App for you. A plan counts everyone who works in the App, people and AI agents.
 
-This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Plans and prices: <https://gauzy.co/pricing>. Ever Platform itself is not open source, the Apps are.
 
-You should have received a copy of the relevant GNU Licenses along with this program. If not, see <http://www.gnu.org/licenses>.
+A commercial license bought with a single payment before this change stays valid, and its holder is a lifetime
+member of Ever Platform. A commercial license paid as a subscription continues as a membership at the same price.
 
-We suggest to check a great overview about different open-source licenses at <https://choosealicense.com/licenses>.  
-For example, for AGPL v3 (strongest copyleft license we use) conditions can be summarized as following:
-
--   making available complete source code of licensed works and modifications, which include larger works using a licensed work, under the same license.
--   Copyright and license notices must be preserved
--   Contributors provide an express grant of patent rights.
--   When a modified version is used to provide a service over a network, the complete source code of the modified version must be made available.
-
-Feel free to [Contact Us](https://github.com/ever-co/gauzy#contact-us) for an additional information about used open-source licenses!
-
-### _Gauzy Platform Small Business_ License
-
-Gauzy™ Platform Small Business License can be purchased by small businesses with annual revenues do not exceed \$1 million and used for single owned Company.
-For more information, please see https://gauzy.co/pricing or contact us at <mailto:gauzy@ever.co>.
-
-### _Gauzy Platform Enterprise_ License
-
-Gauzy™ Platform Enterprise License can be purchased by businesses with more than \$1 million in annual revenue and used for unlimited amount of owned companies.
-For more information, please see https://gauzy.co/pricing or contact us at <mailto:gauzy@ever.co>.
+We support the open-source community. Genuine non-profit and open-source projects get membership of Ever Platform free of charge, with no limit on members (AI credits are not included), and we're happy to help with a free hosting option (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)). Feel free to contact us at <mailto:ever@ever.co> to make a request.
 
 ## Credits
 
